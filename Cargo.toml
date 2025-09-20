@@ -1,0 +1,20 @@
+[package]
+name = "dhcpc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap =  { version = "4.5", features = ["derive"] }
+clap-verbosity-flag = "3.0.3"
+log = { version = "0.1", package = "tracing"}
+tracing-subscriber = "0.3"
+
+cfg-if = "1.0.3"
+
+socket2 = "0.6.0"
+dhcproto = "0.13.0"
+netdev = "0.36.0"
+tokio = { version = "1.46.1", features = ["full"] }
+anyhow = "1.0"
+rand = "0.9.1"
+hostname = "0.4.1"
